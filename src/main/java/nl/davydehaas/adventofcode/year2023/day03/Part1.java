@@ -46,9 +46,9 @@ class Part1 {
         return sum;
     }
     
-    private static boolean isPartNumber(int xLeft, int xRight, int y, char[][] engine) {
+    private static boolean isPartNumber(int leftX, int rightX, int y, char[][] engine) {
         // Left
-        int left = xLeft - 1;
+        int left = leftX - 1;
         if (engine[y - 1][left] != '.') {
             return true;
         }
@@ -59,7 +59,7 @@ class Part1 {
             return true;
         }
         // Right
-        int right = xRight + 1;
+        int right = rightX + 1;
         if (engine[y - 1][right] != '.') {
             return true;
         }
@@ -70,7 +70,7 @@ class Part1 {
             return true;
         }
         // Middle
-        for (int x = xLeft; x < xRight + 1; x++) {
+        for (int x = leftX; x < rightX + 1; x++) {
             // Above
             if (engine[y - 1][x] != '.') {
                 return true;
