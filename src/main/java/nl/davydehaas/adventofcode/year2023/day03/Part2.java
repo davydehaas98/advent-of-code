@@ -76,17 +76,17 @@ class Part2 {
         StringBuilder number = new StringBuilder();
         number.append(engine[y][x]);
         // Check left
-        for (int xLeft = x - 1; xLeft > 0; xLeft--) {
-            if (Character.isDigit(engine[y][xLeft])) {
-                number.insert(0, engine[y][xLeft]);
+        for (int leftX = x - 1; leftX > 0; leftX--) {
+            if (Character.isDigit(engine[y][leftX])) {
+                number.insert(0, engine[y][leftX]);
             } else {
                 break;
             }
         }
         // Check right
-        for (int xRight = x + 1; xRight < engine.length; xRight++) {
-            if (Character.isDigit(engine[y][xRight])) {
-                number.append(engine[y][xRight]);
+        for (int rightX = x + 1; rightX < engine.length; rightX++) {
+            if (Character.isDigit(engine[y][rightX])) {
+                number.append(engine[y][rightX]);
             } else {
                 break;
             }
