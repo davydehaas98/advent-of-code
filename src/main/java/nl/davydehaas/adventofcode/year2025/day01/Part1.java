@@ -21,7 +21,6 @@ class Part1 {
             char direction = instruction.charAt(0);
             int rotation = Integer.parseInt(instruction.substring(1)) % 100;
             
-            
             if (direction == 'L') {
                 if (dialState - rotation < 0) {
                     dialState = dialState + 100 - rotation;
